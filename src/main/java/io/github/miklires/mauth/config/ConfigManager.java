@@ -176,8 +176,6 @@ public class ConfigManager {
     public boolean isTelegramEnabled() { return cfg().getBoolean("telegram.enabled", false); }
     public String getTelegramToken() { return cfg().getString("telegram.token", ""); }
     public int getTelegramPollTimeout() { return Math.max(5, Math.min(50, cfg().getInt("telegram.poll-timeout-seconds", 25))); }
-    public boolean isMetricsEnabled() { return cfg().getBoolean("metrics.enabled", true); }
-    public int getBstatsId() { return Math.max(0, cfg().getInt("metrics.bstats-id", 0)); }
     public boolean isUpdateCheckEnabled() { return cfg().getBoolean("updates.enabled", true); }
     public String getModrinthProjectId() { return cfg().getString("updates.modrinth-project-id", "").trim(); }
     public int getUpdateIntervalHours() { return range("updates.interval-hours", 24, 1, 720); }

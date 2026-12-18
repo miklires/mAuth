@@ -173,8 +173,6 @@ public final class MAuth extends JavaPlugin implements MAuthApi {
         captchaManager = new CaptchaManager(this);
         webPanelServer = new WebPanelServer(this);
         webPanelServer.start();
-        int bstatsId = configManager.getBstatsId();
-        if (configManager.isMetricsEnabled() && bstatsId > 0) new org.bstats.bukkit.Metrics(this, bstatsId);
         UpdateChecker updates = new UpdateChecker(this);
         scheduler.async(updates::check);
         int updateHours = configManager.getUpdateIntervalHours();

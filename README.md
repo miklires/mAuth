@@ -14,7 +14,6 @@
   </p>
 
   <p>
-    <a href="https://bstats.org/plugin/bukkit/mAuth/33343"><img alt="bStats" src="https://img.shields.io/badge/bStats-33343-2F9BE6?style=for-the-badge"></a>
     <a href="https://github.com/miklires/mAuth/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/miklires/mAuth?style=for-the-badge"></a>
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-5382A1?style=for-the-badge">
   </p>
@@ -34,7 +33,7 @@ mAuth only supports authenticated Minecraft clients. A standalone server must us
 - separate login/registration deadlines with a localized countdown boss bar
 - duplicate-session protection and reliable save/restore around the built-in limbo world
 - account imports from AuthMe, nLogin, LibreLogin, and OpeNLogin
-- a protected local web panel, PlaceholderAPI values, audit history, and bStats
+- a protected local web panel, PlaceholderAPI values, and audit history
 
 ## Requirements
 
@@ -51,7 +50,7 @@ mAuth only supports authenticated Minecraft clients. A standalone server must us
 4. Add optional addon jars beside the core jar.
 5. For proxy mode, set the same `shared-secret` on the proxy and backend.
 
-H2 is the default storage. Discord, Telegram, email, VPN lookup, and the web panel stay disabled until configured. bStats and update checks can be disabled separately.
+H2 is the default storage. Discord, Telegram, email, VPN lookup, and the web panel stay disabled until configured.
 
 ## Configuration
 
@@ -61,7 +60,6 @@ H2 is the default storage. Discord, Telegram, email, VPN lookup, and the web pan
 - `proxy.shared-secret`: signed synchronization with the Velocity addon
 - `vpn` and `geoip`: risk provider, location database, caching, and fail-open or fail-closed behavior
 - `web`: bind address, port, and generated Basic authentication token
-- `metrics.bstats-id` and `updates.modrinth-project-id`: optional metrics and update discovery
 
 Config files carry a version number. Missing settings are added when mAuth upgrades an older config. Player messages live in `lang/en_US.yml` and `lang/ru_RU.yml`; another locale file can be selected with `language.default`.
 
@@ -93,9 +91,9 @@ The protected panel lists accounts and active sessions and lets an administrator
 
 When PlaceholderAPI is installed, mAuth registers `%mauth_authenticated%`, `%mauth_status%`, and `%mauth_version%`.
 
-## Telemetry and updates
+## Privacy
 
-mAuth uses [bStats plugin ID 33343](https://bstats.org/plugin/bukkit/mAuth/33343) for anonymous usage statistics. Disable collection with `metrics.enabled: false`. The update checker reads the public Modrinth project and can be disabled independently with `updates.enabled: false`.
+The plugin does not send usage telemetry to external services. The optional update check reads public Modrinth release metadata. It does not send server statistics or install updates. To turn it off, set `updates.enabled: false`.
 
 ## Build
 

@@ -165,10 +165,6 @@ telegram:
   token: ""
   poll-timeout-seconds: 25
 
-metrics:
-  enabled: true
-  bstats-id: 33343
-
 updates:
   enabled: true
   modrinth-project-id: "xk0cx4UM"

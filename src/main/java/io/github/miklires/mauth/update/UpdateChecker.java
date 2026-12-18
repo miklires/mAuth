@@ -30,7 +30,7 @@ public class UpdateChecker {
             HttpRequest request = HttpRequest.newBuilder(
                             URI.create("https://api.modrinth.com/v2/project/" + encoded + "/version"))
                     .timeout(Duration.ofMillis(plugin.getConfigManager().getUpdateTimeoutMillis()))
-                    .header("User-Agent", "miklires/mAuth/" + plugin.getPluginMeta().getVersion())
+                    .header("User-Agent", "miklires/mAuth")
                     .GET().build();
             HttpResponse<String> response = http.send(request, HttpResponse.BodyHandlers.ofString());
             if (response.statusCode() != 200) {

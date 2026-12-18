@@ -37,7 +37,6 @@ dependencies {
 
     implementation("at.favre.lib:bcrypt:0.10.2")
     implementation("org.bouncycastle:bcprov-jdk18on:1.84")
-    implementation("org.bstats:bstats-bukkit:3.1.0")
     compileOnly("com.zaxxer:HikariCP:6.2.1")
     compileOnly("com.h2database:h2:2.3.232")
     compileOnly("org.xerial:sqlite-jdbc:3.47.1.0")
@@ -73,7 +72,6 @@ tasks {
 
         relocate("at.favre.lib", "io.github.miklires.mauth.libs.bcrypt")
         relocate("org.bouncycastle", "io.github.miklires.mauth.libs.bouncycastle")
-        relocate("org.bstats", "io.github.miklires.mauth.libs.bstats")
         relocate("okhttp3", "io.github.miklires.mauth.libs.okhttp3")
         relocate("okio", "io.github.miklires.mauth.libs.okio")
 
