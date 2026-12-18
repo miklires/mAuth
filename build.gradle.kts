@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "io.github.miklires"
-version = "1.0.3"
+version = "1.0.3-paper26.4-beta.1"
 
 modrinth {
     token.set(System.getenv("MODRINTH_TOKEN") ?: "")
@@ -32,7 +32,7 @@ repositories {
 
 dependencies {
     implementation(project(":api"))
-    compileOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.71-alpha")
     compileOnly("me.clip:placeholderapi:2.11.7")
 
     implementation("at.favre.lib:bcrypt:0.10.2")
@@ -105,8 +105,8 @@ sourceSets {
 dependencies {
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
     testImplementation("org.junit.jupiter:junit-jupiter")
-    testCompileOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    testCompileOnly("io.papermc.paper:paper-api:26.4.build.71-alpha")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    testRuntimeOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    testRuntimeOnly("io.papermc.paper:paper-api:26.4.build.71-alpha")
     testRuntimeOnly("com.maxmind.geoip2:geoip2:5.2.0")
 }

@@ -18,7 +18,7 @@ repositories {
 dependencies {
     compileOnly(project(":"))
     compileOnly(project(":api"))
-    compileOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.71-alpha")
     implementation("net.dv8tion:JDA:5.6.1") {
         exclude(module = "opus-java")
     }
